@@ -33,7 +33,7 @@ Please alsorefer to the original documentation for more information.
 ### 🛠 SETUP.md
 includes links to .md files on the required software, installations steps, and nfcore set up testing
 >
-> This includes instructions for both personal linux and ARTEMIS configurations (currently undergoing testing)
+> This includes instructions for links to both personal linux and ARTEMIS configurations
 > Access to UoS HPC/HRC must be granted by ITS
 > 
 > Users can learn and access this and subsequent step without basespace and NextSeq1000 training
@@ -42,8 +42,9 @@ includes links to .md files on the required software, installations steps, and n
 
 ### 🍏 EXAMPLE_RUN.md
 Please refer to links to original documentation. 
-This .md includes commands to run the pipeline from personal linux, and a minimal workflow for running the pipeline on Artemis
-> for information on uploading files to the Artemis workspace, refer to the HPC_EXAMPLE_RUN.md file located in the CUT&RUN Soutoglou lab repo
+This .md includes commands to run the pipeline from personal linux, 
+> for information on uploading files to the Artemis workspace and example HPC C&R runs, refer to the HPC_EXAMPLE_RUN.md file located in the CUT&RUN Soutoglou lab repo
+> specific ATAC-seq .md for Artemis is currently undergoing testing (12/26)
 > https://github.com/joannafernandez/cut-run_for_soutoglou_laboratory
 
 ---
