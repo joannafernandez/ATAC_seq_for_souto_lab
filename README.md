@@ -44,8 +44,9 @@ includes links to .md files on the required software, installations steps, and n
 Please refer to links to original documentation. 
 This .md includes commands to run the pipeline from personal linux, 
 > for information on uploading files to the Artemis workspace and example HPC C&R runs, refer to the HPC_EXAMPLE_RUN.md file located in the CUT&RUN Soutoglou lab repo
-> specific ATAC-seq .md for Artemis is currently undergoing testing (12/26)
 > https://github.com/joannafernandez/cut-run_for_soutoglou_laboratory
+>
+> specific ATAC-seq .md for Artemis is currently undergoing testing (12/26)
 
 ---
 
